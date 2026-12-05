@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "description": "Falling Blocks: a falling-pieces puzzle with four modes, hold and T-spins, in one HTML page (fan-made)",
-  "author": "ALEXalesha",
+  "author": "MechtaFork",
   "license": "MIT",
-  "homepage": "https://alexalesha.github.io/FallingBlocks/",
+  "homepage": "https://mechtafork.github.io/FallingBlocks/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ALEXalesha/FallingBlocks.git"
+    "url": "git+https://github.com/MechtaFork/FallingBlocks.git"
   },
   "scripts": {
     "test": "playwright test"
